@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redonda | Yerba Mate Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">REDONDA</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-nosotros">Nosotros</a></li>
+                <li><a href="#tienda">Tienda</a></li>
+                <li><a href="#suscripciones">Suscripciones</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Yerba Mate sin palo. <br><span>Esencia Uruguaya, Corazón Argentino.</span></h1>
+            <p>Una molienda fina para quienes buscan una experiencia intensa y duradera.</p>
+            <a href="#tienda" class="btn-primary">Ver Productos</a>
+        </div>
+    </section>
+
+    <section id="sobre-nosotros" class="about container">
+        <div class="about-text">
+            <h2>Nuestra Mística</h2>
+            <hr>
+            <p>Redonda nace de la búsqueda de la perfección en el mate. Seleccionamos las mejores hojas de las tierras misioneras para lograr un estilo "tipo uruguayo": molienda fina, sin palo y con un estacionamiento natural que garantiza un sabor equilibrado desde el primer hasta el último termo.</p>
+        </div>
+    </section>
+
+    <section id="tienda" class="shop container">
+        <h2 class="section-title">Tienda Online</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img">500g</div>
+                <h3>Redonda Clásica 500g</h3>
+                <p>$4.500</p>
+                <button class="btn-shop">Agregar al Carrito</button>
+            </div>
+            <div class="product-card">
+                <div class="product-img">1kg</div>
+                <h3>Redonda Pack Familiar 1kg</h3>
+                <p>$8.200</p>
+                <button class="btn-shop">Agregar al Carrito</button>
+            </div>
+            <div class="product-card">
+                <div class="product-img">KIT</div>
+                <h3>Kit de Inicio Redonda</h3>
+                <p>$15.000</p>
+                <button class="btn-shop">Agregar al Carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="suscripciones" class="subs">
+        <div class="container">
+            <h2>Club Redonda</h2>
+            <p>Recibí tu yerba todos los meses y nunca te quedes sin mate.</p>
+            <div class="subs-grid">
+                <div class="subs-card highlight">
+                    <h3>Plan Cebador</h3>
+                    <p>2kg por mes + Envío gratis</p>
+                    <span class="price">$15.500 / mes</span>
+                    <button class="btn-primary">Suscribirme</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Redonda Yerba Mate - Buenos Aires, Argentina</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
